@@ -53,6 +53,10 @@ Then open the folder in an agent chat and start with project setup. That's it.
 
 Upgrading from the old `.cursorrules.yaml` file? Delete it and install the files above. Same rules, split into one file per role.
 
+### Use it with Grok Bot
+
+Prefer Grok Bot? Add the [Designer Grok Bot template](https://x.ai/bot/IuKTvObYFyQVqH1Edphte) and run the same six stages from a one-page brief.
+
 ## Example: Finley, start to finish
 
 Finley is a personal finance dashboard for a solo consultant whose personal and business money run through the same accounts. It is not a generic budgeting app. Every screen has to answer a decision in under a minute.
